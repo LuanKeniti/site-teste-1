@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InovaTech — Soluções em TI</title>
+  <meta name="description" content="Site simples de pequena empresa fictícia feito com Bootstrap.">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons (opcional) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#top"><i class="bi bi-cpu me-1"></i>InovaTech</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-primary" href="#contato">Pedir orçamento</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header id="top" class="py-5 hero">
+    <div class="container py-5">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold">Tecnologia simples para o seu negócio</h1>
+          <p class="lead text-secondary">Suporte em TI, sites e redes — rápido, claro e sem complicação.</p>
+          <div class="d-flex gap-2 mt-3">
+            <a href="#servicos" class="btn btn-primary btn-lg"><i class="bi bi-rocket-takeoff me-1"></i>Ver serviços</a>
+            <a href="#contato" class="btn btn-outline-primary btn-lg">Fale conosco</a>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img class="img-fluid rounded-4 border" src="https://picsum.photos/900/500?random=15" alt="Equipe trabalhando com tecnologia">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Serviços -->
+  <section id="servicos" class="py-5">
+    <div class="container">
+      <h2 class="h1 fw-bold mb-4">Serviços</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <i class="bi bi-globe2 fs-2 text-primary"></i>
+              <h5 class="mt-3">Sites & Landing Pages</h5>
+              <p class="text-secondary">Criação de sites rápidos, responsivos e fáceis de editar.</p>
+              <ul class="small text-secondary mb-0">
+                <li>SEO básico</li>
+                <li>Hospedagem e domínio</li>
+                <li>Integração com WhatsApp</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <i class="bi bi-wrench-adjustable fs-2 text-primary"></i>
+              <h5 class="mt-3">Suporte em TI</h5>
+              <p class="text-secondary">Atendimento remoto e presencial para seu escritório.</p>
+              <ul class="small text-secondary mb-0">
+                <li>Formatação e backup</li>
+                <li>Instalação de softwares</li>
+                <li>Manutenção preventiva</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100">
+            <div class="card-body">
+              <i class="bi bi-diagram-3 fs-2 text-primary"></i>
+              <h5 class="mt-3">Redes & Wi-Fi</h5>
+              <p class="text-secondary">Projeto, configuração e melhoria de redes pequenas.</p>
+              <ul class="small text-secondary mb-0">
+                <li>Roteadores e Access Points</li>
+                <li>Segurança básica (MFA, senhas)</li>
+                <li>Suporte contínuo</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-5 bg-light border-top border-bottom">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="h1 fw-bold">Quem somos</h2>
+          <p class="text-secondary">A <strong>InovaTech</strong> é uma empresa fictícia criada para estudos e portfólio. Nosso foco é traduzir tecnologia para linguagem simples e entregar resultado prático.</p>
+          <div class="d-flex gap-4 mt-3">
+            <div>
+              <div class="h3 mb-0">+30</div>
+              <small class="text-secondary">projetos entregues</small>
+            </div>
+            <div>
+              <div class="h3 mb-0">24h</div>
+              <small class="text-secondary">tempo médio de resposta</small>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <img class="img-fluid rounded-4 border" src="https://picsum.photos/900/520?random=22" alt="Notebook com código e café">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-5">
+    <div class="container">
+      <h2 class="h1 fw-bold mb-4">Contato</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <form class="needs-validation" novalidate>
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome</label>
+              <input id="nome" type="text" class="form-control" required>
+              <div class="invalid-feedback">Informe seu nome.</div>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input id="email" type="email" class="form-control" required>
+              <div class="invalid-feedback">Informe um e-mail válido.</div>
+            </div>
+            <div class="mb-3">
+              <label for="mensagem" class="form-label">Mensagem</label>
+              <textarea id="mensagem" class="form-control" rows="4" required></textarea>
+              <div class="invalid-feedback">Escreva sua mensagem.</div>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+            <span id="status" class="ms-2 small text-success d-none">Mensagem enviada! (demo)</span>
+          </form>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-4 border rounded-4 h-100">
+            <h5><i class="bi bi-whatsapp me-2"></i>WhatsApp</h5>
+            <p class="mb-3"><a class="link-primary text-decoration-none" href="https://wa.me/5500000000000" target="_blank">+55 (00) 00000-0000</a></p>
+            <h5><i class="bi bi-geo-alt me-2"></i>Endereço</h5>
+            <p class="mb-0">Rua Exemplo, 123 — São Paulo/SP</p>
+            <small class="text-secondary">Atendimento de seg a sex, 9h às 18h</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-4 border-top">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <div class="small text-secondary">© 2025 InovaTech — Empresa fictícia para fins acadêmicos</div>
+      <div class="d-flex gap-3 small">
+        <a class="text-decoration-none" href="#top">Voltar ao topo</a>
+        <a class="text-decoration-none" href="#servicos">Serviços</a>
+        <a class="text-decoration-none" href="#contato">Contato</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Seu JS -->
+  <script src="script.js"></script>
+</body>
+</html>

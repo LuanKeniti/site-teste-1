@@ -1,0 +1,19 @@
+
+body {
+  scroll-behavior: smooth;
+  padding-top: 70px; 
+}
+
+.hero {
+  background: radial-gradient(900px 500px at 10% 10%, #eaf2ff 0, #ffffff 50%),
+              linear-gradient(180deg, #ffffff 0, #f8f9fb 100%);
+}
+
+.card { border: 1px solid rgba(13,110,253,.08); }
+
+.navbar-brand { letter-spacing: .3px; }
+
+.btn-primary { box-shadow: 0 .25rem .75rem rgba(13,110,253,.25); }
+
+footer a { color: inherit; }
+footer a:hover { text-decoration: underline; }
